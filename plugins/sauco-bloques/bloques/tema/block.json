@@ -1,0 +1,18 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "sauco/tema",
+	"title": "Modo claro y oscuro",
+	"category": "widgets",
+	"description": "Botón que cambia entre flores (claro) y bayas (oscuro) y recuerda la elección.",
+	"textdomain": "sauco",
+	"supports": {
+		"autoRegister": true,
+		"html": false,
+		"interactivity": true,
+		"multiple": false
+	},
+	"render": "file:./render.php",
+	"style": "file:./style.css",
+	"viewScriptModule": "file:./view.js"
+}

@@ -1,0 +1,19 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "sauco/integraciones",
+	"title": "Integraciones con Salesforce",
+	"category": "widgets",
+	"description": "Diagrama de los orígenes de un lead y ejemplo del envío.",
+	"textdomain": "sauco",
+	"supports": {
+		"autoRegister": true,
+		"html": false,
+		"interactivity": true,
+		"multiple": false,
+		"align": [ "wide", "full" ]
+	},
+	"render": "file:./render.php",
+	"style": "file:./style.css",
+	"viewScriptModule": "file:./view.js"
+}

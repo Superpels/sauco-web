@@ -1,0 +1,16 @@
+.wp-block-sauco-movimiento {
+	min-height: 2.75rem;
+	padding: 0;
+	border: 0;
+	background: none;
+	color: var(--acento);
+	font: inherit;
+	text-align: left;
+	text-decoration: underline 1px;
+	text-underline-offset: 0.3em;
+	cursor: pointer;
+}
+.wp-block-sauco-movimiento:active { text-decoration-thickness: 3px; }
+@media (hover: hover) {
+	.wp-block-sauco-movimiento:hover { text-decoration-thickness: 2px; }
+}

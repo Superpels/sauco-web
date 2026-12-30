@@ -1,0 +1,16 @@
+/* El icono anuncia el modo al que se cambia: una baya en claro, una flor en oscuro. */
+.tema__baya { fill: var(--baya); transform: scale(var(--flor)); }
+.tema__flor { fill: currentcolor; transform: scale(var(--fruto)); }
+.tema__polen { fill: var(--polen); }
+
+@media (hover: hover) {
+	.wp-block-sauco-tema:hover .tema__baya { fill: currentcolor; }
+}
+
+.tema__a-claro { display: none; }
+:root[data-tema="oscuro"] .tema__a-claro { display: inline; }
+:root[data-tema="oscuro"] .tema__a-oscuro { display: none; }
+@media (prefers-color-scheme: dark) {
+	:root:not([data-tema="claro"]) .tema__a-claro { display: inline; }
+	:root:not([data-tema="claro"]) .tema__a-oscuro { display: none; }
+}

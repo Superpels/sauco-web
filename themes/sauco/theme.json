@@ -1,0 +1,364 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Saúco",
+	"settings": {
+		"appearanceTools": false,
+		"useRootPaddingAwareAlignments": true,
+		"layout": {
+			"contentSize": "40rem",
+			"wideSize": "81rem",
+			"allowCustomContentAndWideSize": false
+		},
+		"color": {
+			"defaultPalette": false,
+			"defaultGradients": false,
+			"defaultDuotone": false,
+			"custom": false,
+			"customGradient": false,
+			"customDuotone": false,
+			"palette": [
+				{
+					"slug": "papel",
+					"name": "Papel",
+					"color": "#fbfcf7"
+				},
+				{
+					"slug": "caja",
+					"name": "Caja",
+					"color": "#e9f0d8"
+				},
+				{
+					"slug": "hoja",
+					"name": "Hoja",
+					"color": "#bcd48f"
+				},
+				{
+					"slug": "tallo",
+					"name": "Tallo",
+					"color": "#4f7a2c"
+				},
+				{
+					"slug": "polen",
+					"name": "Polen",
+					"color": "#d9a400"
+				},
+				{
+					"slug": "tinta",
+					"name": "Tinta",
+					"color": "#24112c"
+				},
+				{
+					"slug": "ciruela",
+					"name": "Ciruela",
+					"color": "#5b4a62"
+				},
+				{
+					"slug": "vino",
+					"name": "Vino",
+					"color": "#a80f55"
+				},
+				{
+					"slug": "rosa",
+					"name": "Rosa",
+					"color": "#ff78ab"
+				},
+				{
+					"slug": "frambuesa",
+					"name": "Frambuesa",
+					"color": "#d42a70"
+				},
+				{
+					"slug": "noche",
+					"name": "Noche",
+					"color": "#2a1233"
+				},
+				{
+					"slug": "hoja-noche",
+					"name": "Hoja noche",
+					"color": "#231029"
+				},
+				{
+					"slug": "fondo-noche",
+					"name": "Fondo noche",
+					"color": "#150a1a"
+				},
+				{
+					"slug": "marfil",
+					"name": "Marfil",
+					"color": "#f8eef6"
+				},
+				{
+					"slug": "lila",
+					"name": "Lila",
+					"color": "#cdb6d3"
+				},
+				{
+					"slug": "baya",
+					"name": "Baya",
+					"color": "#4b2262"
+				},
+				{
+					"slug": "baya-honda",
+					"name": "Baya honda",
+					"color": "#36164a"
+				},
+				{
+					"slug": "baya-viva",
+					"name": "Baya viva",
+					"color": "#5d2d7c"
+				},
+				{
+					"slug": "baya-clara",
+					"name": "Baya clara",
+					"color": "#a66fd2"
+				},
+				{
+					"slug": "brillo",
+					"name": "Brillo",
+					"color": "#c9a6e6"
+				}
+			]
+		},
+		"typography": {
+			"defaultFontSizes": false,
+			"customFontSize": false,
+			"fluid": false,
+			"dropCap": false,
+			"fontStyle": false,
+			"fontWeight": false,
+			"letterSpacing": false,
+			"lineHeight": false,
+			"textDecoration": false,
+			"textTransform": false,
+			"writingMode": false,
+			"fontFamilies": [
+				{
+					"slug": "titulos",
+					"name": "Funnel Display",
+					"fontFamily": "\"Funnel Display\", \"Funnel Sans\", system-ui, sans-serif",
+					"fontFace": [
+						{
+							"fontFamily": "Funnel Display",
+							"fontWeight": "300 800",
+							"fontStyle": "normal",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/funnel-display-latin-wght-normal.woff2"
+							]
+						}
+					]
+				},
+				{
+					"slug": "texto",
+					"name": "Funnel Sans",
+					"fontFamily": "\"Funnel Sans\", system-ui, sans-serif",
+					"fontFace": [
+						{
+							"fontFamily": "Funnel Sans",
+							"fontWeight": "300 800",
+							"fontStyle": "normal",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/funnel-sans-latin-wght-normal.woff2"
+							]
+						}
+					]
+				},
+				{
+					"slug": "codigo",
+					"name": "Código",
+					"fontFamily": "ui-monospace, Menlo, Consolas, monospace"
+				}
+			],
+			"fontSizes": [
+				{
+					"slug": "pequeno",
+					"name": "Pequeño",
+					"size": "1rem"
+				},
+				{
+					"slug": "base",
+					"name": "Base",
+					"size": "1.125rem"
+				},
+				{
+					"slug": "intro",
+					"name": "Intro",
+					"size": "clamp(1.1875rem, 1.1411rem + 0.1905vw, 1.3125rem)"
+				},
+				{
+					"slug": "titulo-tres",
+					"name": "Título 3",
+					"size": "clamp(1.375rem, 1.2821rem + 0.3810vw, 1.625rem)"
+				},
+				{
+					"slug": "destacado",
+					"name": "Destacado",
+					"size": "clamp(1.75rem, 1.4714rem + 1.1429vw, 2.5rem)"
+				},
+				{
+					"slug": "titulo-dos",
+					"name": "Título 2",
+					"size": "clamp(2.25rem, 1.6464rem + 2.4762vw, 3.875rem)"
+				},
+				{
+					"slug": "titulo-uno",
+					"name": "Título 1",
+					"size": "clamp(2.75rem, 2.0071rem + 3.0476vw, 4.75rem)"
+				},
+				{
+					"slug": "cifra",
+					"name": "Cifra",
+					"size": "clamp(3.5rem, 2.8500rem + 2.6667vw, 5.25rem)"
+				}
+			]
+		},
+		"spacing": {
+			"defaultSpacingSizes": false,
+			"customSpacingSize": false,
+			"padding": true,
+			"margin": true,
+			"blockGap": true,
+			"units": [
+				"rem",
+				"%",
+				"vw"
+			],
+			"spacingSizes": [
+				{
+					"slug": "minimo",
+					"name": "4 px",
+					"size": "0.25rem"
+				},
+				{
+					"slug": "muy-pequeno",
+					"name": "8 px",
+					"size": "0.5rem"
+				},
+				{
+					"slug": "pequeno",
+					"name": "12 px",
+					"size": "0.75rem"
+				},
+				{
+					"slug": "medio",
+					"name": "16 px",
+					"size": "1rem"
+				},
+				{
+					"slug": "grande",
+					"name": "24 px",
+					"size": "1.5rem"
+				},
+				{
+					"slug": "muy-grande",
+					"name": "32 px",
+					"size": "2rem"
+				},
+				{
+					"slug": "enorme",
+					"name": "48 px",
+					"size": "3rem"
+				},
+				{
+					"slug": "bloque",
+					"name": "Bloque",
+					"size": "clamp(2.5rem, 1.7571rem + 3.0476vw, 4.5rem)"
+				},
+				{
+					"slug": "seccion",
+					"name": "Sección",
+					"size": "clamp(4rem, 3.6286rem + 1.5238vw, 5rem)"
+				},
+				{
+					"slug": "margen",
+					"name": "Margen",
+					"size": "clamp(1.25rem, 0.0429rem + 4.9524vw, 4.5rem)"
+				}
+			]
+		},
+		"custom": {
+			"radio": {
+				"foco": "4px",
+				"caja": "0.875rem",
+				"boton": "1.6875rem"
+			},
+			"duracion": {
+				"estado": "0.25s",
+				"tema": "0.7s"
+			}
+		}
+	},
+	"styles": {
+		"color": {
+			"background": "var(--fondo)",
+			"text": "var(--texto)"
+		},
+		"spacing": {
+			"blockGap": "var(--wp--preset--spacing--medio)",
+			"padding": {
+				"left": "var(--wp--preset--spacing--margen)",
+				"right": "var(--wp--preset--spacing--margen)",
+				"top": "0",
+				"bottom": "0"
+			}
+		},
+		"typography": {
+			"fontFamily": "var(--wp--preset--font-family--texto)",
+			"fontSize": "var(--wp--preset--font-size--base)",
+			"lineHeight": "1.55",
+			"fontWeight": "400"
+		},
+		"elements": {
+			"heading": {
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--titulos)",
+					"fontWeight": "500",
+					"letterSpacing": "-0.025em"
+				}
+			},
+			"h1": {
+				"typography": {
+					"fontSize": "var(--wp--preset--font-size--titulo-uno)",
+					"lineHeight": "1"
+				}
+			},
+			"h2": {
+				"typography": {
+					"fontSize": "var(--wp--preset--font-size--titulo-dos)",
+					"lineHeight": "1.02"
+				}
+			},
+			"h3": {
+				"typography": {
+					"fontSize": "var(--wp--preset--font-size--titulo-tres)",
+					"lineHeight": "1.15",
+					"letterSpacing": "-0.015em"
+				}
+			},
+			"link": {
+				"color": {
+					"text": "inherit"
+				},
+				":hover": {
+					"color": {
+						"text": "var(--acento)"
+					}
+				}
+			}
+		}
+	},
+	"templateParts": [
+		{
+			"name": "cabecera",
+			"title": "Cabecera",
+			"area": "header"
+		},
+		{
+			"name": "pie",
+			"title": "Pie",
+			"area": "footer"
+		}
+	]
+}

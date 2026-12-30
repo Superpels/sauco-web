@@ -1,0 +1,18 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "sauco/movimiento",
+	"title": "Parar el movimiento",
+	"category": "widgets",
+	"description": "Botón que para y reanuda todas las animaciones de la página.",
+	"textdomain": "sauco",
+	"supports": {
+		"autoRegister": true,
+		"html": false,
+		"interactivity": true,
+		"multiple": false
+	},
+	"render": "file:./render.php",
+	"style": "file:./style.css",
+	"viewScriptModule": "@sauco/pagina"
+}

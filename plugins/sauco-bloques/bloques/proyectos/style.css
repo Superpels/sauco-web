@@ -1,0 +1,48 @@
+.wp-block-sauco-proyectos {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(min(28.75rem, 100%), 1fr));
+	align-items: start;
+	gap: var(--wp--preset--spacing--bloque);
+}
+.wp-block-sauco-proyectos h3 { margin: 0 0 var(--wp--preset--spacing--grande); }
+.proyectos__lista { margin: 0; padding: 0; list-style: none; }
+.proyecto.proyectos__fila {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	width: 100%;
+	gap: var(--wp--preset--spacing--minimo) var(--wp--preset--spacing--grande);
+	padding-block: var(--wp--preset--spacing--pequeno);
+	border-top: 1px solid var(--linea);
+	text-align: left;
+}
+.proyectos__nombre {
+	flex: 1 1 auto;
+	font-family: var(--wp--preset--font-family--titulos);
+	font-size: var(--wp--preset--font-size--destacado);
+	font-weight: 500;
+	letter-spacing: -0.025em;
+	line-height: 1.1;
+}
+/* Las capturas se apilan en la misma celda. Las ocultas ocupan su sitio: así ya están descargadas al elegirlas. */
+.proyectos__capturas { display: grid; gap: var(--wp--preset--spacing--grande); }
+.proyectos__captura { grid-area: 1 / 1; margin: 0; }
+.proyectos__captura[hidden] { display: block; visibility: hidden; }
+.proyectos__captura figcaption { margin-top: var(--wp--preset--spacing--pequeno); }
+.proyectos__imagen {
+	box-sizing: border-box;
+	display: block;
+	width: 100%;
+	height: auto;
+	margin: 0;
+	aspect-ratio: 16 / 9;
+	border-radius: var(--wp--custom--radio--caja);
+	object-fit: cover;
+}
+.proyectos__imagen.hueco { display: grid; }
+
+/* Sin JavaScript no se puede elegir: se ven todas. */
+@media (scripting: none) {
+	.proyectos__captura { grid-area: auto; }
+	.proyectos__captura[hidden] { visibility: visible; }
+}

@@ -1,0 +1,19 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "sauco/medicion",
+	"title": "Medición de la página",
+	"category": "widgets",
+	"description": "Registro de lo que pasa en la página. No sale del navegador.",
+	"textdomain": "sauco",
+	"supports": {
+		"autoRegister": true,
+		"html": false,
+		"interactivity": true,
+		"multiple": false,
+		"align": [ "wide", "full" ]
+	},
+	"render": "file:./render.php",
+	"style": "file:./style.css",
+	"viewScriptModule": "file:./view.js"
+}

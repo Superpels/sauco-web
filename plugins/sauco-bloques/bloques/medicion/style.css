@@ -1,0 +1,25 @@
+.wp-block-sauco-medicion { display: grid; justify-items: start; gap: var(--wp--preset--spacing--medio); }
+.medicion__permiso.dado { background: var(--texto); color: var(--fondo); }
+
+/* Alto fijo de seis filas: los eventos llegan sin mover la página. */
+.medicion__eventos {
+	--fila: 2.5625rem;
+	width: 100%;
+	min-height: calc(var(--fila) * 6);
+	margin: 0;
+	padding: 0;
+	border-bottom: 1px solid var(--linea);
+	background: repeating-linear-gradient(var(--linea) 0 1px, transparent 1px var(--fila));
+	font-family: var(--wp--preset--font-family--codigo);
+	font-size: var(--wp--preset--font-size--pequeno);
+	list-style: none;
+}
+.medicion__eventos li {
+	display: grid;
+	grid-template-columns: 4.75rem minmax(0, 1fr) auto;
+	align-items: center;
+	gap: var(--wp--preset--spacing--pequeno);
+	height: var(--fila);
+	line-height: 1.5;
+}
+.medicion__eventos li[hidden] { display: none; }

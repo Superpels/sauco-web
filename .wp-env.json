@@ -1,0 +1,20 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/wp-env.json",
+	"core": null,
+	"phpVersion": "8.5",
+	"multisite": true,
+	"themes": [
+		"./themes/sauco"
+	],
+	"plugins": [
+		"./plugins/sauco-bloques"
+	],
+	"mappings": {
+		"wp-content/mu-plugins/sauco-formularios.php": "./mu-plugins/sauco-formularios.php",
+		"wp-content/mu-plugins/sauco-idiomas.php": "./mu-plugins/sauco-idiomas.php"
+	},
+	"config": {
+		"WP_DEBUG": true,
+		"SCRIPT_DEBUG": true
+	}
+}

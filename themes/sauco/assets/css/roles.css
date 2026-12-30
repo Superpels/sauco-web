@@ -1,0 +1,59 @@
+/* Roles de color. Los bloques usan solo estos roles, nunca un color de la paleta ni un hexadecimal.
+   Los valores salen de theme.json. El modo lo decide el sistema, salvo que <html> lleve data-tema. */
+:root {
+	color-scheme: light dark;
+	--fondo: light-dark(var(--wp--preset--color--papel), var(--wp--preset--color--fondo-noche));
+	--texto: light-dark(var(--wp--preset--color--tinta), var(--wp--preset--color--marfil));
+	--suave: light-dark(var(--wp--preset--color--ciruela), var(--wp--preset--color--lila));
+	--acento: light-dark(var(--wp--preset--color--vino), var(--wp--preset--color--rosa));
+	--sobre-acento: light-dark(var(--wp--preset--color--papel), var(--wp--preset--color--fondo-noche));
+	--foco: var(--acento);
+	--caja: light-dark(var(--wp--preset--color--caja), var(--wp--preset--color--noche));
+	--linea: color-mix(in srgb, var(--texto) 18%, transparent);
+	/* Dibujo de la planta */
+	--tallo: light-dark(var(--wp--preset--color--tallo), var(--wp--preset--color--frambuesa));
+	--petalo: var(--wp--preset--color--papel);
+	--petalo-fondo: var(--wp--preset--color--caja);
+	--grosor-tallo: 0.375rem;
+	--polen: var(--wp--preset--color--polen);
+	--baya: light-dark(var(--wp--preset--color--baya), var(--wp--preset--color--baya-viva));
+	--baya-fondo: light-dark(var(--wp--preset--color--baya-honda), var(--wp--preset--color--baya));
+	--brillo: var(--wp--preset--color--brillo);
+	/* 1 enseña la flor, 0 la esconde. En oscuro salen las bayas. */
+	--flor: 1;
+	--fruto: 0;
+}
+:root[data-tema="claro"] { color-scheme: light; }
+:root[data-tema="oscuro"] { color-scheme: dark; --flor: 0; --fruto: 1; }
+@media (prefers-color-scheme: dark) {
+	:root:not([data-tema="claro"]) { --flor: 0; --fruto: 1; }
+}
+
+/* Superficies: cada fondo trae su texto, su acento y su foco, todos AA. */
+.is-style-hoja, .is-style-noche, .is-style-vino {
+	background: var(--fondo);
+	color: var(--texto);
+	--linea: color-mix(in srgb, var(--texto) 18%, transparent);
+}
+.is-style-hoja {
+	--fondo: light-dark(var(--wp--preset--color--hoja), var(--wp--preset--color--hoja-noche));
+	--suave: light-dark(var(--wp--preset--color--tinta), var(--wp--preset--color--lila));
+	--foco: light-dark(var(--wp--preset--color--tinta), var(--wp--preset--color--rosa));
+}
+.is-style-noche {
+	--fondo: var(--wp--preset--color--noche);
+	--texto: var(--wp--preset--color--marfil);
+	--suave: var(--wp--preset--color--lila);
+	--acento: var(--wp--preset--color--rosa);
+	--sobre-acento: var(--wp--preset--color--fondo-noche);
+	--foco: var(--wp--preset--color--rosa);
+	--caja: var(--wp--preset--color--fondo-noche);
+}
+.is-style-vino {
+	--fondo: var(--wp--preset--color--vino);
+	--texto: var(--wp--preset--color--papel);
+	--suave: var(--wp--preset--color--papel);
+	--acento: var(--wp--preset--color--hoja);
+	--sobre-acento: var(--wp--preset--color--tinta);
+	--foco: var(--wp--preset--color--papel);
+}

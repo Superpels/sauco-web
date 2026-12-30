@@ -1,0 +1,19 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "sauco/umbela",
+	"title": "Umbela de saúco",
+	"category": "widgets",
+	"description": "La planta de la portada: una flor, o una baya en oscuro, por cada web entregada.",
+	"textdomain": "sauco",
+	"supports": {
+		"autoRegister": true,
+		"html": false,
+		"interactivity": true,
+		"multiple": false,
+		"align": [ "wide", "full" ]
+	},
+	"render": "file:./render.php",
+	"style": "file:./style.css",
+	"viewScriptModule": "file:./view.js"
+}

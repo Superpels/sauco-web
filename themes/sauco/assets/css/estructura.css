@@ -1,0 +1,118 @@
+/* Cabecera, pie y rejilla general. Los colores salen de roles.css. */
+html { --barra: 4.25rem; scroll-behavior: smooth; scroll-padding-top: var(--barra); }
+/* El hueco es para que la barra no tape lo que tiene el foco. Las secciones ya traen su aire,
+   y lo que va dentro de la barra no necesita que la página se mueva. */
+main section[id], header :is(a, button) { scroll-margin-top: calc(var(--barra) * -1); }
+
+/* El cambio de modo se funde; al cargar no hay transición porque el modo ya está puesto. */
+body, .is-style-hoja, .is-style-noche, .is-style-vino {
+	transition: background-color var(--wp--custom--duracion--tema), color var(--wp--custom--duracion--tema);
+}
+
+:where(h1, h2, h3) { text-wrap: balance; }
+
+/* Los fondos de sección se tocan: el espacio va dentro de cada una. */
+.wp-site-blocks > * { margin-block: 0; }
+
+.solo-lectores {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	clip-path: inset(50%);
+	white-space: nowrap;
+}
+
+/* Logo: la flor y las bayas ocupan el mismo sitio y se turnan según el modo. */
+.logo {
+	display: flex;
+	align-items: center;
+	gap: var(--wp--preset--spacing--muy-pequeno);
+	font-family: var(--wp--preset--font-family--titulos);
+	font-size: var(--wp--preset--font-size--titulo-tres);
+	font-weight: 500;
+	letter-spacing: -0.025em;
+	text-decoration: none;
+}
+.logo svg { width: 1.875rem; height: 1.875rem; }
+.logo__flor, .logo__bayas { transition: transform 0.5s cubic-bezier(0.3, 1.4, 0.5, 1); }
+.logo__flor { transform: scale(var(--flor)); }
+.logo__bayas { transform: scale(var(--fruto)); }
+.logo__petalos, .logo__tallos { fill: var(--acento); }
+.logo__tallos { fill: none; stroke: var(--acento); }
+.logo__centro { fill: var(--fondo); }
+.logo__baya { fill: var(--wp--preset--color--baya-clara); }
+.logo__reflejo { fill: none; stroke: var(--wp--preset--color--marfil); }
+
+/* Cabecera */
+.cabecera__menu a, .cabecera__idioma a { text-decoration: none; }
+.cabecera__menu .wp-block-navigation-item__content { padding-block: var(--wp--preset--spacing--muy-pequeno); }
+.cabecera__idioma a { display: block; padding: var(--wp--preset--spacing--muy-pequeno); }
+
+/* Al subir por la página, la cabecera vuelve como una barra fija. El estado lo pone cabecera.js.
+   Se recorta por arriba y por abajo sin cambiar de tamaño: así no mueve el contenido. */
+header[data-estado] {
+	--recorte: var(--wp--preset--spacing--pequeno);
+	position: sticky;
+	z-index: 6;
+	top: calc(var(--wp-admin--admin-bar--position-offset, 0px) - var(--recorte));
+	transition: transform var(--wp--custom--duracion--estado);
+}
+header[data-estado="visible"] { animation: cabecera-entra var(--wp--custom--duracion--estado); }
+header[data-estado="oculta"] { transform: translateY(-100%); }
+/* Con el teclado aparece de golpe: si llegara tarde, el navegador movería la página para buscarla. */
+header[data-estado]:has(:focus-visible) { transform: none; animation: none; transition: none; }
+header[data-estado] .cabecera { position: relative; background: none; }
+header[data-estado] .cabecera::before {
+	content: "";
+	position: absolute;
+	z-index: -1;
+	inset: var(--recorte) 0;
+	background: color-mix(in srgb, var(--fondo) 85%, transparent);
+	-webkit-backdrop-filter: blur(0.75rem);
+	backdrop-filter: blur(0.75rem);
+}
+@keyframes cabecera-entra {
+	from { transform: translateY(-100%); }
+}
+
+.cabecera__abrir svg { fill: none; stroke: currentcolor; stroke-width: 1.8; stroke-linecap: round; }
+
+/* El menú es un popover: en ancho se ve siempre; en estrecho lo abre el botón. */
+@media (min-width: 67.5rem) {
+	.cabecera__abrir { display: none; }
+	#menu { display: flex; position: static; margin: 0; padding: 0; border: 0; background: none; color: inherit; overflow: visible; }
+}
+@media (max-width: 67.4375rem) {
+	#menu {
+		--foco: var(--fondo);
+		--acento: var(--fondo);
+		position: fixed;
+		box-sizing: border-box;
+		inset: calc(var(--barra) + var(--wp-admin--admin-bar--height, 0px) + var(--wp--preset--spacing--muy-pequeno)) var(--wp--preset--spacing--margen) auto auto;
+		min-width: 14rem;
+		margin: 0;
+		padding: var(--wp--preset--spacing--medio) var(--wp--preset--spacing--grande);
+		border: 0;
+		border-radius: var(--wp--custom--radio--caja);
+		background: var(--texto);
+		color: var(--fondo);
+	}
+	/* El bloque Navegación pone su propio display, que gana al del navegador. */
+	#menu:not(:popover-open) { display: none; }
+	#menu:popover-open { animation: menu-entra var(--wp--custom--duracion--estado); }
+	#menu .wp-block-navigation__container { flex-direction: column; align-items: stretch; gap: 0; width: 100%; }
+	#menu a { display: block; padding-block: var(--wp--preset--spacing--pequeno); }
+	:has(> #menu:popover-open) .cabecera__abrir { background: var(--texto); color: var(--fondo); }
+}
+@keyframes menu-entra {
+	from { opacity: 0; transform: translateY(-0.5rem); }
+}
+
+/* En los móviles más estrechos no caben el nombre y los cuatro controles: queda el símbolo. */
+@media (max-width: 23rem) {
+	.logo__nombre { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+}
+
+/* Pie */
+.pie a { display: inline-block; padding-block: var(--wp--preset--spacing--minimo); }

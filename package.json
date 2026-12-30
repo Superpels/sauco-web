@@ -1,0 +1,25 @@
+{
+	"name": "sauco-web",
+	"private": true,
+	"scripts": {
+		"entorno": "wp-env start",
+		"entorno:parar": "wp-env stop",
+		"wp": "wp-env run cli wp",
+		"dibujos": "node herramientas/generar-dibujos.mjs",
+		"redes": "node herramientas/imagen-redes.mjs",
+		"comprobar": "node herramientas/comprobar.mjs",
+		"html": "sh herramientas/validar-html.sh",
+		"lighthouse": "lhci autorun"
+	},
+	"devDependencies": {
+		"@lhci/cli": "^0.18.0",
+		"@wordpress/env": "^12.4.1",
+		"axe-core": "^4.14.1",
+		"playwright-core": "^1.66.1",
+		"vnu-jar": "^26.12.22"
+	},
+	"engines": {
+		"node": ">=22.22.2"
+	},
+	"type": "module"
+}

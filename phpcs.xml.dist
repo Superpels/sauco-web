@@ -1,0 +1,40 @@
+<?xml version="1.0"?>
+<ruleset name="Saúco Web">
+	<description>Estándares de WordPress.</description>
+
+	<file>themes/sauco</file>
+	<file>plugins/sauco-bloques</file>
+	<file>mu-plugins</file>
+	<file>herramientas</file>
+	<!-- Los genera «wp i18n make-php». -->
+	<exclude-pattern>*.l10n.php</exclude-pattern>
+
+	<arg name="extensions" value="php"/>
+	<arg name="colors"/>
+	<arg value="sp"/>
+
+	<config name="minimum_wp_version" value="7.0"/>
+
+	<rule ref="WordPress"/>
+
+	<!-- El nombre view.asset.php lo fija WordPress. -->
+	<rule ref="WordPress.Files.FileName">
+		<exclude-pattern>*.asset.php</exclude-pattern>
+	</rule>
+
+	<rule ref="WordPress.WP.I18n">
+		<properties>
+			<property name="text_domain" type="array">
+				<element value="sauco"/>
+			</property>
+		</properties>
+	</rule>
+
+	<rule ref="WordPress.NamingConventions.PrefixAllGlobals">
+		<properties>
+			<property name="prefixes" type="array">
+				<element value="sauco"/>
+			</property>
+		</properties>
+	</rule>
+</ruleset>

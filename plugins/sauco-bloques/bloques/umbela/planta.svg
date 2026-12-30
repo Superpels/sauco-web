@@ -1,0 +1,66 @@
+<defs><path id="umbela-petalo" d="M0 0C-0.407 -0.291 -0.616 -0.863 -0.06 -0.998Q0 -0.93 0.06 -0.998C0.616 -0.863 0.407 -0.291 0 0Z"/><g id="umbela-flor"><g class="umbela__flor"><path class="umbela__petalos" d="M0 0C-0.407 -0.291 -0.616 -0.863 -0.06 -0.998Q0 -0.93 0.06 -0.998C0.616 -0.863 0.407 -0.291 0 0ZM0 0C0.151 -0.477 0.63 -0.852 0.931 -0.365Q0.884 -0.287 0.968 -0.251C1.011 0.319 0.402 0.297 0 0ZM0 0C0.5 -0.004 1.005 0.336 0.635 0.772Q0.547 0.752 0.538 0.843C0.009 1.06 -0.158 0.474 0 0ZM0 0C0.158 0.474 -0.009 1.06 -0.538 0.843Q-0.547 0.752 -0.635 0.772C-1.005 0.336 -0.5 -0.004 0 0ZM0 0C-0.402 0.297 -1.011 0.319 -0.968 -0.251Q-0.884 -0.287 -0.931 -0.365C-0.63 -0.852 -0.151 -0.477 0 0Z"/><path class="umbela__estambres" d="M0.247 -0.34h0M0.399 0.13h0M0 0.42h0M-0.399 0.13h0M-0.247 -0.34h0"/><circle class="umbela__centro" r=".13"/></g><g class="umbela__baya"><circle class="umbela__piel" r=".72"/><path class="umbela__reflejo" d="M-.42-.12A.44.44 0 0 1-.05-.46"/></g></g></defs>
+<g class="umbela__planta"><g class="umbela__tallos"><path stroke-width="10" d="M450 2204Q450 1609.7 450 640"/><path stroke-width="6.5" d="M450 640Q450 587.6 450 502M450 640Q544.4 590.9 581.1 510.7M450 640Q465.6 609.4 471.7 559.6M450 640Q365.2 597.8 332.3 528.9M450 640Q382 572 355.6 461M450 640Q492.7 567.7 509.3 449.8"/><path stroke-width="3.8" d="M450 502Q478.1 462 489 396.6M450 502Q418.8 475.5 406.7 432.2M450 502Q437.8 447.6 433.1 359M450 502Q520.5 478.2 548 439.3M332.3 528.9Q315 484 308.3 410.9M509.3 449.8Q544.3 414.4 557.9 356.5M471.7 559.6Q454.5 530.6 447.8 483.3M355.6 461Q335 418 327 347.8M581.1 510.7Q627.7 475.4 645.8 417.7M332.3 528.9Q296.9 504.4 283.1 464.4M509.3 449.8Q496.1 398.8 490.9 315.4M471.7 559.6Q543 535.6 570.7 496.6M355.6 461Q257.7 431.2 219.6 382.6M581.1 510.7Q646.8 454.4 672.3 362.4M471.7 559.6Q390.1 543.9 358.4 518.3M355.6 461Q352.5 401.2 351.3 303.5M581.1 510.7Q665.3 493.6 698 465.8M332.3 528.9Q221.4 498.6 178.2 449.3M509.3 449.8Q574.2 394.3 599.5 303.6M471.7 559.6Q499.7 553.4 510.7 543.4M355.6 461Q244.2 413.3 200.9 335.5M581.1 510.7Q711.8 468.3 762.6 399"/><path stroke-width="2" d="M351.3 303.5Q329.7 269 321.3 212.7M351.3 303.5Q377.7 272.3 388 221.4M490.9 315.4Q476.7 278.2 471.2 217.4M351.3 303.5Q322.7 277.6 311.6 235.4M599.5 303.6Q628.1 271.3 639.3 218.5M599.5 303.6Q576.9 272.8 568.1 222.5M200.9 335.5Q214.5 307.2 219.8 260.9M200.9 335.5Q157 315.2 140 282.1M327 347.8Q338.2 309.5 342.5 247.1M490.9 315.4Q528.7 283.5 543.4 231.5M327 347.8Q282.9 316.2 265.7 264.6M490.9 315.4Q477.1 287.4 471.7 241.6M599.5 303.6Q629.3 279.7 640.9 240.7M219.6 382.6Q225.4 346.8 227.6 288.3M219.6 382.6Q167.7 355 147.6 309.9M433.1 359Q449.3 319.5 455.6 255.2M557.9 356.5Q545.6 317.7 540.8 254.4M327 347.8Q330.4 320.7 331.7 276.4M433.1 359Q397.2 325.6 383.2 271.1M672.3 362.4Q703 328.3 714.9 272.7M557.9 356.5Q600.8 324.3 617.5 271.7M219.6 382.6Q210.4 360.1 206.8 323.4M308.3 410.9Q288.2 372.7 280.4 310.3M433.1 359Q448.8 331.2 454.9 285.8M672.3 362.4Q655.9 331.6 649.5 281.2M557.9 356.5Q553.2 329.3 551.4 284.9M489 396.6Q468 358.7 459.8 296.9M672.3 362.4Q711.4 340.4 726.6 304.3M178.2 449.3Q124.3 425.8 103.4 387.5M178.2 449.3Q183.5 417.6 185.6 365.9M308.3 410.9Q330.3 380.5 338.9 331M308.3 410.9Q272.4 387.1 258.5 348.3M489 396.6Q525.7 363.2 539.9 308.8M762.6 399Q765.9 367.2 767.2 315.2M406.7 432.2Q371.4 398.6 357.7 343.9M645.8 417.7Q670.4 381.4 679.9 322.1M283.1 464.4Q265.1 428.7 258.1 370.3M489 396.6Q482.8 372.2 480.4 332.3M178.2 449.3Q161.6 434.4 155.1 410.1M548 439.3Q560.6 400.6 565.4 337.6M645.8 417.7Q628.2 388.5 621.3 340.8M762.6 399Q775.2 381.2 780.1 352.1M406.7 432.2Q407.4 410.3 407.7 374.7M283.1 464.4Q242.4 445.4 226.6 414.4M645.8 417.7Q686 396.3 701.6 361.5M548 439.3Q523.8 411.6 514.4 366.5M283.1 464.4Q301.8 439.6 309 399M548 439.3Q583.1 415.9 596.8 377.7M447.8 483.3Q417.8 451.2 406.1 398.8M698 465.8Q693 433.7 691.1 381.4M447.8 483.3Q477.6 451.1 489.2 398.7M358.4 518.3Q350.7 485.3 347.7 431.4M698 465.8Q751.1 443 771.7 405.8M570.7 496.6Q552.8 464.7 545.8 412.8M447.8 483.3Q447.6 466.4 447.6 439M570.7 496.6Q612.2 469.6 628.4 425.6M698 465.8Q709.4 451.1 713.8 427.1M358.4 518.3Q321.4 503 307 478.1M358.4 518.3Q381.3 500.8 390.1 472.1M510.7 543.4Q519.3 513.4 522.7 464.5M570.7 496.6Q576.1 482.5 578.2 459.6M510.7 543.4Q483.9 529 473.4 505.6M510.7 543.4Q543.4 532.6 556.1 515M406.7 432.2Q430.8 386.7 440.2 312.6"/></g>
+<use href="#umbela-flor" class="umbela__lejos" transform="translate(321.3 212.7)rotate(-48)scale(26.8)"/>
+<use href="#umbela-flor" class="umbela__lejos" transform="translate(388 221.4)rotate(-64)scale(34.5)"/>
+<use href="#umbela-flor" class="umbela__lejos" transform="translate(471.2 217.4)rotate(-26)scale(27.6)"/>
+<use href="#umbela-flor" class="umbela__lejos" transform="translate(311.6 235.4)rotate(-24)scale(28.4)"/>
+<use href="#umbela-flor" class="umbela__lejos" transform="translate(639.3 218.5)rotate(40)scale(26.8)"/>
+<use href="#umbela-flor" class="umbela__lejos" transform="translate(568.1 222.5)rotate(58)scale(34.3)"/>
+<use href="#umbela-flor" class="umbela__lejos" transform="translate(219.8 260.9)rotate(-10)scale(29.3)"/>
+<use href="#umbela-flor" class="umbela__lejos" transform="translate(140 282.1)rotate(-7)scale(29.8)"/>
+<use href="#umbela-flor" class="umbela__lejos" transform="translate(342.5 247.1)rotate(-25)scale(29.3)"/>
+<use href="#umbela-flor" class="umbela__lejos" transform="translate(543.4 231.5)rotate(62)scale(28.4)"/>
+<use href="#umbela-flor" class="umbela__lejos" transform="translate(265.7 264.6)rotate(-62)scale(29.9)"/>
+<use href="#umbela-flor" class="umbela__lejos" transform="translate(471.7 241.6)rotate(-69)scale(29.2)"/>
+<use href="#umbela-flor" class="umbela__lejos" transform="translate(640.9 240.7)rotate(5)scale(28.4)"/>
+<use href="#umbela-flor" class="umbela__lejos" transform="translate(227.6 288.3)rotate(-70)scale(30.9)"/>
+<use href="#umbela-flor" class="umbela__lejos" transform="translate(147.6 309.9)rotate(-71)scale(31.4)"/>
+<use href="#umbela-flor" class="umbela__lejos" transform="translate(455.6 255.2)rotate(-69)scale(37.2)"/>
+<use href="#umbela-flor" class="umbela__lejos" transform="translate(540.8 254.4)rotate(56)scale(29.8)"/>
+<use href="#umbela-flor" class="umbela__lejos" transform="translate(331.7 276.4)rotate(-10)scale(30.9)"/>
+<use href="#umbela-flor" class="umbela__lejos" transform="translate(383.2 271.1)rotate(-61)scale(30.8)"/>
+<use href="#umbela-flor" class="umbela__lejos" transform="translate(714.9 272.7)rotate(67)scale(29.7)"/>
+<use href="#umbela-flor" transform="translate(617.5 271.7)rotate(23)scale(30.4)"/>
+<use href="#umbela-flor" transform="translate(206.8 323.4)rotate(-60)scale(40.4)"/>
+<use href="#umbela-flor" transform="translate(280.4 310.3)rotate(-21)scale(40.2)"/>
+<use href="#umbela-flor" transform="translate(454.9 285.8)rotate(-48)scale(31.6)"/>
+<use href="#umbela-flor" transform="translate(649.5 281.2)rotate(67)scale(38.2)"/>
+<use href="#umbela-flor" transform="translate(551.4 284.9)rotate(17)scale(31.4)"/>
+<use href="#umbela-flor" transform="translate(459.8 296.9)rotate(21)scale(32.1)"/>
+<use href="#umbela-flor" transform="translate(726.6 304.3)rotate(36)scale(38.9)"/>
+<use href="#umbela-flor" transform="translate(103.4 387.5)rotate(-2)scale(34.4)"/>
+<use href="#umbela-flor" transform="translate(185.6 365.9)rotate(-46)scale(34.2)"/>
+<use href="#umbela-flor" transform="translate(338.9 331)rotate(-15)scale(33.5)"/>
+<use href="#umbela-flor" transform="translate(258.5 348.3)rotate(-19)scale(42.1)"/>
+<use href="#umbela-flor" transform="translate(539.9 308.8)rotate(1)scale(40.4)"/>
+<use href="#umbela-flor" transform="translate(767.2 315.2)rotate(63)scale(31.5)"/>
+<use href="#umbela-flor" transform="translate(357.7 343.9)rotate(-54)scale(34.1)"/>
+<use href="#umbela-flor" transform="translate(679.9 322.1)rotate(45)scale(32.5)"/>
+<use href="#umbela-flor" transform="translate(258.1 370.3)rotate(-41)scale(43.2)"/>
+<use href="#umbela-flor" transform="translate(480.4 332.3)rotate(54)scale(33.7)"/>
+<use href="#umbela-flor" transform="translate(155.1 410.1)rotate(-40)scale(35.7)"/>
+<use href="#umbela-flor" transform="translate(565.4 337.6)rotate(50)scale(33.7)"/>
+<use href="#umbela-flor" transform="translate(621.3 340.8)rotate(33)scale(33.7)"/>
+<use href="#umbela-flor" transform="translate(780.1 352.1)rotate(41)scale(33.1)"/>
+<use href="#umbela-flor" transform="translate(407.7 374.7)rotate(-32)scale(35.4)"/>
+<use href="#umbela-flor" transform="translate(226.6 414.4)rotate(-44)scale(36.3)"/>
+<use href="#umbela-flor" transform="translate(701.6 361.5)rotate(15)scale(34.1)"/>
+<use href="#umbela-flor" transform="translate(514.4 366.5)rotate(31)scale(43.5)"/>
+<use href="#umbela-flor" transform="translate(309 399)rotate(-13)scale(36)"/>
+<use href="#umbela-flor" transform="translate(596.8 377.7)rotate(16)scale(35.2)"/>
+<use href="#umbela-flor" transform="translate(406.1 398.8)rotate(-63)scale(36.2)"/>
+<use href="#umbela-flor" transform="translate(691.1 381.4)rotate(59)scale(43.4)"/>
+<use href="#umbela-flor" transform="translate(489.2 398.7)rotate(59)scale(36.2)"/>
+<use href="#umbela-flor" transform="translate(347.7 431.4)rotate(-7)scale(37.3)"/>
+<use href="#umbela-flor" transform="translate(771.7 405.8)rotate(42)scale(35.3)"/>
+<use href="#umbela-flor" transform="translate(545.8 412.8)rotate(6)scale(36.6)"/>
+<use href="#umbela-flor" transform="translate(447.6 439)rotate(46)scale(37.6)"/>
+<use href="#umbela-flor" transform="translate(628.4 425.6)rotate(63)scale(36.8)"/>
+<use href="#umbela-flor" transform="translate(713.8 427.1)rotate(36)scale(45.3)"/>
+<use href="#umbela-flor" transform="translate(307 478.1)rotate(-12)scale(38.7)"/>
+<use href="#umbela-flor" transform="translate(390.1 472.1)rotate(-36)scale(38.7)"/>
+<use href="#umbela-flor" transform="translate(522.7 464.5)rotate(10)scale(38.4)"/>
+<use href="#umbela-flor" transform="translate(578.2 459.6)rotate(52)scale(38.1)"/>
+<use href="#umbela-flor" transform="translate(473.4 505.6)rotate(6)scale(39.7)"/>
+<use href="#umbela-flor" transform="translate(556.1 515)rotate(63)scale(39.9)"/>
+<use href="#umbela-flor" class="umbela__principal" transform="translate(440.2 312.6)rotate(-21)scale(53.4)"/></g>

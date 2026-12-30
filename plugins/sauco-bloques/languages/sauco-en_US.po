@@ -1,0 +1,280 @@
+# Textos en inglés de sauco-web.com. Tras editarlo: wp i18n make-php plugins/sauco-bloques/languages
+msgid ""
+msgstr ""
+"Language: en_US\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: sauco\n"
+
+#: bloques/embudo/render.php:17
+msgid "Muchas visitas entran por la izquierda y unas pocas llegan a conversión, dibujadas como flores."
+msgstr "Many visits come in from the left and a few become conversions, drawn as flowers."
+
+#: bloques/embudo/render.php:21
+msgid "Visitas"
+msgstr "Visits"
+
+#: bloques/embudo/render.php:21
+msgid "Eventos"
+msgstr "Events"
+
+#: bloques/embudo/render.php:21
+msgid "Conversiones"
+msgstr "Conversions"
+
+#: bloques/integraciones/render.php:13
+msgid "formulario_enviado"
+msgstr "form_submitted"
+
+#: bloques/integraciones/render.php:13
+msgid "demo"
+msgstr "demo"
+
+#: bloques/integraciones/render.php:14
+msgid "reunion_reservada"
+msgstr "meeting_booked"
+
+#: bloques/integraciones/render.php:14
+msgid "ventas"
+msgstr "sales"
+
+#: bloques/integraciones/render.php:15
+msgid "registro_webinar"
+msgstr "webinar_signup"
+
+#: bloques/integraciones/render.php:15
+msgid "webinar"
+msgstr "webinar"
+
+#: bloques/integraciones/render.php:22
+msgid "origen"
+msgstr "source"
+
+#: bloques/integraciones/render.php:23
+msgid "evento"
+msgstr "event"
+
+#: bloques/integraciones/render.php:24
+msgid "ana@ejemplo.com"
+msgstr "ana@example.com"
+
+#: bloques/integraciones/render.php:25
+msgid "campana"
+msgstr "campaign"
+
+#: bloques/integraciones/render.php:37
+msgid "Sin leads todavía"
+msgstr "No leads yet"
+
+#: bloques/integraciones/render.php:39
+msgid "1 lead recibido"
+msgstr "1 lead received"
+
+#. translators: %d: número de leads, dos o más.
+#: bloques/integraciones/render.php:41
+#, php-format
+msgid "%d leads recibidos"
+msgstr "%d leads received"
+
+#: bloques/integraciones/render.php:71
+msgid "Datos de ejemplo."
+msgstr "Sample data."
+
+#: bloques/medicion/render.php:32
+msgid "Medición permitida"
+msgstr "Tracking allowed"
+
+#: bloques/medicion/render.php:32
+msgid "Medición denegada"
+msgstr "Tracking denied"
+
+#: bloques/medicion/render.php:34
+msgid "Esperando eventos"
+msgstr "Waiting for events"
+
+#: bloques/medicion/render.php:34
+msgid "Sin permiso no se registra nada"
+msgstr "Nothing is recorded without consent"
+
+#: bloques/movimiento/render.php:19
+msgid "Prueba a parar el movimiento de esta página"
+msgstr "Try stopping the motion on this page"
+
+#: bloques/movimiento/render.php:19
+msgid "Volver a mover esta página"
+msgstr "Bring this page back to life"
+
+#: bloques/proyectos/render.php:42
+msgid "Selección de proyectos"
+msgstr "Selected projects"
+
+#. translators: %s: nombre del proyecto.
+#: bloques/proyectos/render.php:67
+#, php-format
+msgid "Captura de %s"
+msgstr "Screenshot of %s"
+
+#: bloques/rayos-x/render.php:17
+msgid "SVG calculado en 3D con JavaScript propio. Cada flor es un muelle que responde al cursor. Se para cuando no se ve."
+msgstr "SVG computed in 3D with custom JavaScript. Each flower is a spring that responds to the cursor. It stops when out of view."
+
+#: bloques/rayos-x/render.php:18
+msgid "HTML que sirve WordPress. Cero JavaScript. El tallo que crece al bajar es solo CSS."
+msgstr "HTML served by WordPress. Zero JavaScript. The stem that grows as you scroll is pure CSS."
+
+#: bloques/rayos-x/render.php:19
+msgid "Interactivity API de WordPress. El lead sigue una curva SVG."
+msgstr "WordPress Interactivity API. The lead follows an SVG curve."
+
+#: bloques/rayos-x/render.php:20
+msgid "Cada proyecto es una entrada que se edita en WordPress. La captura florece con clip-path."
+msgstr "Each project is a post you edit in WordPress. The screenshot blooms with clip-path."
+
+#: bloques/rayos-x/render.php:21
+msgid "Lista semántica. Colores, tipos y espacios salen de theme.json."
+msgstr "A semantic list. Colors, type and spacing come from theme.json."
+
+#: bloques/rayos-x/render.php:22
+msgid "Una capa de datos real. Los eventos se quedan en tu navegador."
+msgstr "A real data layer. Events stay in your browser."
+
+#: bloques/rayos-x/render.php:23
+msgid "Se maneja con teclado y respeta «reducir movimiento»."
+msgstr "Works with a keyboard and respects “reduce motion”."
+
+#: bloques/rayos-x/render.php:24
+msgid "Física de colisiones escrita a mano, sin librerías."
+msgstr "Collision physics written by hand, no libraries."
+
+#: bloques/rayos-x/render.php:51
+#: bloques/rayos-x/render.php:53
+msgid "Rayos X"
+msgstr "X-ray"
+
+#: bloques/rayos-x/render.php:51
+msgid ": ver cómo está hecha esta web"
+msgstr ": see how this site is built"
+
+#: bloques/rayos-x/render.php:54
+msgid "fotogramas por segundo"
+msgstr "frames per second"
+
+#: bloques/rayos-x/render.php:55
+msgid "elementos en la página"
+msgstr "elements on the page"
+
+#: bloques/rayos-x/render.php:56
+msgid "librerías externas"
+msgstr "external libraries"
+
+#: bloques/rayos-x/render.php:57
+msgid "contraste del texto"
+msgstr "text contrast"
+
+#: bloques/rayos-x/render.php:58
+msgid "eventos medidos"
+msgstr "events tracked"
+
+#: bloques/tema/render.php:22
+msgid "Cambiar a modo"
+msgstr "Switch to"
+
+#: bloques/tema/render.php:22
+msgid "Oscuro"
+msgstr "Dark"
+
+#: bloques/tema/render.php:22
+msgid "Claro"
+msgstr "Light"
+
+#: bloques/umbela/render.php:21
+#: buscadores.php:67
+msgid "Umbela de saúco dibujada con código. Cada flor es una web desarrollada por Antxon."
+msgstr "Elder umbel drawn with code. Each flower is a website developed by Antxon."
+
+#: bloques/umbela/render.php:27
+msgid "Lista de webs"
+msgstr "List of websites"
+
+#: bloques/umbela/render.php:28
+msgid "Lista de webs. Los enlaces se abren en otra pestaña."
+msgstr "List of websites. Links open in a new tab."
+
+#: bloques/umbela/render.php:45
+msgid "Cada flor es una web entregada."
+msgstr "Each flower is a website I delivered."
+
+#: bloques/umbela/render.php:45
+msgid "Cada baya es una web entregada."
+msgstr "Each berry is a website I delivered."
+
+#: bloques/umbela/render.php:45
+msgid "Pulsa una."
+msgstr "Press one."
+
+#: buscadores.php:20
+msgid "Más de 16 años creando temas, plugins e integraciones a medida. Los últimos 3, como único desarrollador de una web corporativa internacional."
+msgstr "Over 16 years building custom themes, plugins and integrations. The last 3 as the sole developer of an international corporate website."
+
+#: cv.php:142
+#: cv.php:184
+msgid "CV"
+msgstr "CV"
+
+#: cv.php:188
+msgid "PDF que se entrega en este idioma"
+msgstr "PDF served in this language"
+
+#: cv.php:190
+msgid "Ninguno"
+msgstr "None"
+
+#: cv.php:196
+msgid "Primero súbelo a Medios. Si el sitio en inglés no tiene el suyo, entrega el del español."
+msgstr "Upload it to Media first. If the English site has none, it serves the Spanish one."
+
+#: cv.php:200
+msgid "Descargas"
+msgstr "Downloads"
+
+#: cv.php:201
+msgid "No cuentan los robots conocidos ni las tuyas con la sesión iniciada."
+msgstr "Known bots and your own downloads while logged in are not counted."
+
+#: cv.php:205
+msgid "Día"
+msgstr "Day"
+
+#: cv.php:223
+msgid "Total"
+msgstr "Total"
+
+#: tipo-proyecto.php:22
+msgid "Tipo de web"
+msgstr "Type of website"
+
+#: tipo-proyecto.php:23
+msgid "Mi papel"
+msgstr "My role"
+
+#: tipo-proyecto.php:34
+msgid "Proyectos"
+msgstr "Projects"
+
+#: tipo-proyecto.php:35
+msgid "Proyecto"
+msgstr "Project"
+
+#: tipo-proyecto.php:36
+msgid "Añadir proyecto"
+msgstr "Add project"
+
+#: tipo-proyecto.php:37
+msgid "Editar proyecto"
+msgstr "Edit project"
+
+#: tipo-proyecto.php:44
+msgid "Datos del proyecto"
+msgstr "Project details"

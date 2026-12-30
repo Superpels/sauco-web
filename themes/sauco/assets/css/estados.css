@@ -1,0 +1,75 @@
+/* Hover, foco y pulsado. Hover solo donde hay puntero de verdad: en táctil se ve :active. */
+:where(a, button, summary, input, textarea):focus-visible {
+	outline: 3px solid var(--foco);
+	outline-offset: 3px;
+}
+:where(a, summary):focus-visible { border-radius: var(--wp--custom--radio--foco); }
+
+:where(a) { text-decoration-thickness: 1px; text-underline-offset: 0.3em; }
+a:active { color: var(--acento); text-decoration-thickness: 3px; }
+
+/* .wp-block-button__link es el botón del núcleo: lleno por defecto, de línea con el estilo «Contorno». */
+.boton,
+.wp-block-button .wp-block-button__link {
+	box-sizing: border-box;
+	display: inline-flex;
+	align-items: center;
+	min-height: 3.375rem;
+	padding: 0 var(--wp--preset--spacing--grande);
+	border: 1.5px solid var(--texto);
+	border-radius: var(--wp--custom--radio--boton);
+	font-weight: 500;
+	text-decoration: none;
+	color: var(--texto);
+	background: transparent;
+	transition: background-color var(--wp--custom--duracion--estado), color var(--wp--custom--duracion--estado), border-color var(--wp--custom--duracion--estado);
+}
+.boton--lleno,
+.wp-block-button:not(.is-style-outline) .wp-block-button__link { background: var(--texto); color: var(--fondo); }
+.boton:active,
+.wp-block-button .wp-block-button__link:active { transform: translateY(1px); background: var(--texto); color: var(--fondo); }
+.boton--lleno:active,
+.wp-block-button:not(.is-style-outline) .wp-block-button__link:active { background: var(--acento); border-color: var(--acento); color: var(--sobre-acento); }
+
+/* Botones de la cabecera y orígenes del diagrama */
+.control { min-height: 2.75rem; padding-inline: var(--wp--preset--spacing--medio); border-radius: 1.375rem; font: inherit; cursor: pointer; }
+.control[aria-pressed="true"] { background: var(--texto); color: var(--fondo); }
+
+/* Con icono: en móvil queda solo él, y el texto se esconde nada más que a la vista. */
+.control--icono { gap: var(--wp--preset--spacing--muy-pequeno); }
+.control--icono svg { width: 1.25rem; height: 1.25rem; }
+@media (max-width: 37.5rem) {
+	.control--icono { padding-inline: var(--wp--preset--spacing--pequeno); }
+	.control__texto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+}
+
+/* Fila de «Selección de proyectos» */
+.proyecto { padding: 0; border: 0; background: none; color: inherit; font: inherit; cursor: pointer; }
+.proyecto__nombre { display: inline-block; transition: transform 0.35s, color var(--wp--custom--duracion--estado); }
+.proyecto[aria-pressed="true"] .proyecto__nombre {
+	color: var(--acento);
+	transform: translateX(0.5rem);
+	text-decoration: underline 3px;
+	text-underline-offset: 0.16em;
+}
+
+@media (hover: hover) {
+	a:not(.boton, .wp-element-button):hover { color: var(--acento); text-decoration-line: underline; text-decoration-thickness: 2px; }
+	.boton:hover,
+	.wp-block-button.is-style-outline .wp-block-button__link:hover { background: var(--texto); color: var(--fondo); }
+	.boton--lleno:hover,
+	.wp-block-button:not(.is-style-outline) .wp-block-button__link:hover { background: var(--acento); border-color: var(--acento); color: var(--sobre-acento); }
+	.proyecto:hover .proyecto__nombre { color: var(--acento); transform: translateX(0.5rem); }
+}
+
+/* Lo que no haría nada sin JavaScript no se enseña. */
+@media (scripting: none) {
+	.solo-con-js { display: none !important; }
+}
+
+/* Todo se para si lo pide el sistema o el botón «Prueba a parar el movimiento». */
+:root[data-quieto] { scroll-behavior: auto; }
+:root[data-quieto] *, :root[data-quieto] ::before, :root[data-quieto] ::after { animation: none !important; transition: none !important; }
+@media (prefers-reduced-motion: reduce) {
+	*, ::before, ::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}

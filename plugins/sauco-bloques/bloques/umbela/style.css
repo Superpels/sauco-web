@@ -1,0 +1,117 @@
+.wp-block-sauco-umbela {
+	--lado: min(100vw, 45rem);
+	position: relative;
+	align-self: stretch;
+	min-height: var(--lado);
+}
+
+/* Cuadrado centrado sobre el arranque del tallo que cruza la página. */
+.umbela__marco {
+	position: absolute;
+	top: 50%;
+	left: 50.9%;
+	width: var(--lado);
+	aspect-ratio: 1;
+	transform: translate(-50%, -50%);
+}
+.umbela__marco svg { display: block; width: 100%; height: 100%; overflow: visible; }
+
+/* En oscuro la planta se da la vuelta y cada flor pasa a ser una baya. */
+.umbela__planta {
+	transform: scaleY(calc(var(--flor) * 2 - 1));
+	transform-origin: 450px 450px;
+	transition: transform var(--wp--custom--duracion--tema);
+}
+.umbela__tallos { fill: none; stroke: var(--tallo); stroke-linecap: round; }
+.umbela__marco use { cursor: pointer; }
+/* El tallo principal mide lo mismo que el que baja por la página, sea cual sea el tamaño del dibujo. */
+.umbela__tallos path:first-child { stroke-width: var(--grosor-tallo); vector-effect: non-scaling-stroke; }
+.umbela__flor { transform: scale(var(--flor)); }
+.umbela__baya { transform: scale(var(--fruto), calc(var(--fruto) * -1)); }
+.umbela__petalos { fill: var(--pintura-flor, var(--petalo)); stroke: var(--perfil, var(--fondo)); stroke-width: 0.07; }
+.umbela__estambres { stroke: var(--polen); stroke-width: 0.17; stroke-linecap: round; }
+.umbela__centro { fill: var(--tallo); }
+.umbela__piel { fill: var(--pintura-baya, var(--baya)); stroke: var(--perfil, var(--fondo)); stroke-width: 0.07; }
+.umbela__reflejo { fill: none; stroke: var(--brillo); stroke-width: 0.13; stroke-linecap: round; }
+.umbela__lejos { --pintura-flor: var(--petalo-fondo); --pintura-baya: var(--baya-fondo); }
+.umbela__principal { --pintura-flor: var(--wp--preset--color--rosa); --pintura-baya: var(--wp--preset--color--frambuesa); }
+
+.umbela__petalo { fill: var(--petalo); pointer-events: none; }
+:root[data-tema="oscuro"] .umbela__petalo { fill: var(--baya); }
+@media (prefers-color-scheme: dark) {
+	:root:not([data-tema="claro"]) .umbela__petalo { fill: var(--baya); }
+}
+
+/* Al cargar, los tallos suben y las flores se abren. Es CSS: no espera a ningún guion. */
+/* Empieza en el 60 %: más abajo, el tallo ya queda fuera de la portada. */
+@keyframes umbela-crecer { from { clip-path: inset(60% 0 0); } }
+@keyframes umbela-florecer { from { scale: 0; } }
+@keyframes umbela-aparecer { from { opacity: 0; } }
+.umbela__tallos { animation: umbela-crecer 1.2s cubic-bezier(0.3, 0, 0.3, 1) backwards; }
+.umbela__flor, .umbela__baya { animation: umbela-florecer 0.6s calc(0.6s + var(--turno, 0) * 0.09s) cubic-bezier(0.3, 1.4, 0.5, 1) backwards; }
+.umbela__planta use:nth-child(7n + 1) { --turno: 1; }
+.umbela__planta use:nth-child(7n + 2) { --turno: 5; }
+.umbela__planta use:nth-child(7n + 3) { --turno: 2; }
+.umbela__planta use:nth-child(7n + 4) { --turno: 6; }
+.umbela__planta use:nth-child(7n + 5) { --turno: 3; }
+.umbela__planta use:nth-child(7n + 6) { --turno: 4; }
+
+.umbela__etiqueta {
+	animation: umbela-aparecer 0.3s 1.8s backwards;
+	position: absolute;
+	top: 0;
+	left: 0;
+	margin: 0;
+	padding: var(--wp--preset--spacing--muy-pequeno) var(--wp--preset--spacing--pequeno);
+	border-radius: 1.125rem;
+	background: var(--acento);
+	color: var(--sobre-acento);
+	font-size: var(--wp--preset--font-size--pequeno);
+	font-weight: 500;
+	line-height: 1.3;
+	white-space: nowrap;
+	pointer-events: none;
+	/* Encima de la flor destacada. Son fracciones del lado: al animar, view.js solo cambia estas tres. */
+	--x: 0.489;
+	--y: 0.347;
+	--alto: 0.053;
+	transform: translate(calc(var(--x) * var(--lado) - 50%), calc((var(--flor) * var(--y) + var(--fruto) * (1 - var(--y)) - var(--alto)) * var(--lado) - 100%));
+}
+
+.umbela__nota, .umbela__lista {
+	position: absolute;
+	bottom: 2.125rem;
+	font-size: var(--wp--preset--font-size--pequeno);
+	line-height: 1.35;
+}
+.umbela__nota { right: 0; max-width: 9.2em; margin: 0; text-align: right; }
+
+.umbela__lista { left: 0; z-index: 1; }
+.umbela__lista summary { padding-block: var(--wp--preset--spacing--minimo); text-decoration: underline 1px; text-underline-offset: 0.3em; cursor: pointer; }
+.umbela__panel {
+	box-sizing: border-box;
+	position: absolute;
+	bottom: calc(100% + var(--wp--preset--spacing--muy-pequeno));
+	left: 0;
+	width: min(calc(100vw - var(--wp--preset--spacing--margen) * 2), 36rem);
+	max-height: 22rem;
+	padding: var(--wp--preset--spacing--grande);
+	overflow-y: auto;
+	border-radius: var(--wp--custom--radio--caja);
+	background: var(--caja);
+	color: var(--texto);
+}
+.umbela__panel ul { margin: 0; padding: 0; columns: 14rem; list-style: none; }
+.umbela__panel a { display: inline-block; padding-block: var(--wp--preset--spacing--minimo); }
+
+.solo-oscuro { display: none; }
+:root[data-tema="oscuro"] .solo-oscuro { display: inline; }
+:root[data-tema="oscuro"] .solo-claro { display: none; }
+@media (prefers-color-scheme: dark) {
+	:root:not([data-tema="claro"]) .solo-oscuro { display: inline; }
+	:root:not([data-tema="claro"]) .solo-claro { display: none; }
+}
+
+@media (max-width: 37.5rem) {
+	.wp-block-sauco-umbela { margin-top: calc(var(--wp--preset--spacing--grande) * -1); }
+}

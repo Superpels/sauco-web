@@ -1,0 +1,202 @@
+/* Secciones de la portada. Las rejillas y los espacios vienen de los bloques; aquí va lo que no saben expresar. */
+
+/* Entre secciones no hay hueco: el aire es relleno de cada una. */
+main .portada > *, main .tronco > * { margin-block: 0; }
+.seccion { position: relative; }
+
+.suave { color: var(--suave); }
+.acento, .acento a { color: var(--acento); }
+.fuerte { font-weight: 500; }
+.al-centro { align-items: center; }
+.al-inicio { align-items: start; }
+.al-pie { align-items: end; }
+.sin-vinetas { padding: 0; list-style: none; }
+.sin-vinetas li + li { margin-top: var(--wp--preset--spacing--muy-pequeno); }
+.con-linea { border-top: 1px solid var(--linea); }
+
+.has-intro-font-size { line-height: 1.45; }
+.has-pequeno-font-size { line-height: 1.45; }
+.has-destacado-font-size {
+	font-family: var(--wp--preset--font-family--titulos);
+	font-weight: 500;
+	letter-spacing: -0.025em;
+	line-height: 1.1;
+}
+.cifra {
+	font-family: var(--wp--preset--font-family--titulos);
+	font-weight: 500;
+	letter-spacing: -0.025em;
+	line-height: 0.95;
+}
+
+.titulo-corto { max-width: 24em; }
+.titulo-medio { max-width: 13em; }
+.titulo-largo { max-width: 17em; }
+
+/* Dato que falta. Se ve a propósito y bloquea el lanzamiento. */
+.falta {
+	display: inline-block;
+	padding: 0.1em 0.4em;
+	border: 1.5px dashed currentcolor;
+	border-radius: 0.5rem;
+}
+
+/* Hueco reservado para una imagen. */
+.hueco {
+	display: grid;
+	place-items: center;
+	padding: var(--wp--preset--spacing--grande);
+	border: 1.5px dashed var(--linea);
+	border-radius: var(--wp--custom--radio--caja);
+	background: var(--caja);
+	color: var(--suave);
+	font-size: var(--wp--preset--font-size--pequeno);
+	text-align: center;
+}
+.foto img { display: block; border-radius: var(--wp--custom--radio--caja); }
+
+/* Portada: la cabecera flota sobre la sección para que el tallo pase por detrás en modo oscuro. */
+.home { --cabecera: 5.75rem; }
+.home .cabecera { position: relative; z-index: 2; background: transparent; }
+.home main { margin-top: calc(var(--cabecera) * -1); }
+#inicio { padding-top: var(--cabecera); overflow: clip; }
+/* Con dos columnas, la portada llena la pantalla; si el contenido pide más, crece. */
+@media (min-width: 68.36rem) {
+	#inicio { display: grid; min-height: calc(100vh - var(--wp-admin--admin-bar--height, 0px)); }
+	#inicio > .alignwide { width: 100%; }
+}
+.inicio__texto { position: relative; z-index: 1; }
+.inicio__texto > .inicio__titulo { margin-right: -3vw; }
+.inicio__entradilla { max-width: 31em; }
+.disponible::before {
+	content: "";
+	display: inline-block;
+	width: 0.75rem;
+	height: 0.75rem;
+	margin-right: var(--wp--preset--spacing--muy-pequeno);
+	border-radius: 50%;
+	background: var(--acento);
+}
+
+/* Barra de años: cada etapa ocupa lo que duró. */
+.etapas-barra { display: flex; gap: var(--wp--preset--spacing--minimo); font-weight: 500; }
+.etapas-barra > * { flex: 7 1 0; margin: 0; padding: var(--wp--preset--spacing--pequeno) var(--wp--preset--spacing--medio); border-radius: 0.625rem; background: var(--caja); }
+.etapas-barra > :nth-child(2) { flex-grow: 8; background: var(--wp--preset--color--hoja); color: var(--wp--preset--color--tinta); }
+.etapas-barra > :nth-child(3) { flex-grow: 3; background: var(--acento); color: var(--sobre-acento); }
+
+.filas > * { margin-block: 0; }
+.etapa {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+	gap: var(--wp--preset--spacing--pequeno) var(--wp--preset--spacing--enorme);
+	padding-block: var(--wp--preset--spacing--medio);
+}
+.etapa > *, .principio > * { margin-block: 0; }
+.sin-hueco > * { margin-block: 0; }
+.principio {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(min(28.75rem, 100%), 1fr));
+	align-items: baseline;
+	gap: var(--wp--preset--spacing--muy-pequeno) var(--wp--preset--spacing--bloque);
+	padding-block: var(--wp--preset--spacing--medio);
+}
+
+/* En móvil las bayas ocupan todo el ancho del fondo: se les reserva su alto. */
+#contacto {
+	padding-block: var(--wp--preset--spacing--seccion) calc(var(--wp--preset--spacing--seccion) + var(--wp--preset--spacing--grande));
+	overflow: clip;
+}
+@media (max-width: 43.75rem) {
+	#contacto { padding-bottom: calc(var(--wp--preset--spacing--bloque) + 57.3vw); }
+}
+.contacto__cuerpo { position: relative; z-index: 1; }
+.contacto__texto { max-width: 32em; }
+
+/* El tallo: baja por el margen desde la planta hasta el contacto. Es decoración, por eso no está en el HTML. */
+.tronco {
+	--margen-real: max(var(--wp--preset--spacing--margen), (100% - var(--wp--style--global--wide-size)) / 2);
+	--tallo-x: max(var(--margen-real) / 2, var(--margen-real) - 2.25rem);
+	position: relative;
+}
+.tronco::before {
+	content: "";
+	position: absolute;
+	z-index: 2;
+	top: calc(var(--flor) * 5.375rem);
+	bottom: 0;
+	left: calc(var(--tallo-x) + 2px - var(--grosor-tallo) / 2);
+	width: var(--grosor-tallo);
+	border-radius: 0 0 var(--grosor-tallo) var(--grosor-tallo);
+	background: var(--tallo);
+}
+/* La curva que une la planta con el margen. En oscuro la planta cuelga y no hace falta. */
+.tronco::after {
+	content: "";
+	position: absolute;
+	z-index: 2;
+	top: 0;
+	left: max(0px, (100% - 90rem) / 2);
+	width: min(100%, 90rem);
+	height: 5.5rem;
+	background: var(--tallo);
+	mask: url(../dibujos/curva.svg) 0 0 / 100% 100% no-repeat;
+	opacity: var(--flor);
+	pointer-events: none;
+}
+
+/* Con la portada en una columna, la planta queda centrada y la curva nace en el centro. */
+@media (max-width: 68.35rem) {
+	.tronco::after { --nace: 50%; mask-image: url(../dibujos/curva-centrada.svg); }
+}
+
+/* Un brote en cada título: flor en claro, bayas en oscuro. */
+.tronco > .seccion::before, .tronco > .seccion::after {
+	content: "";
+	position: absolute;
+	z-index: 3;
+	top: calc(var(--wp--preset--spacing--seccion) + 1.125rem);
+	left: calc(var(--tallo-x) + 2px);
+	width: 2.125rem;
+	aspect-ratio: 1;
+	margin-left: -1.0625rem;
+	transition: transform 0.5s cubic-bezier(0.3, 1.4, 0.5, 1);
+}
+.tronco > .seccion::before {
+	background: radial-gradient(circle, var(--polen) 3.4px, var(--acento) 4px);
+	mask: url(../dibujos/flor.svg) center / contain no-repeat;
+	transform: scale(var(--flor));
+}
+.tronco > .seccion::after {
+	background: url(../dibujos/bayas.svg) center / contain no-repeat;
+	transform: scale(var(--fruto));
+}
+.tronco > .seccion--seguida::before, .tronco > .seccion--seguida::after { top: 1.125rem; }
+
+/* Al bajar, los títulos suben, el tallo crece y cada brote se abre. Sin soporte, se ve todo ya crecido. */
+@supports (animation-timeline: view()) {
+	.seccion h2 { animation: subir linear backwards; animation-timeline: view(); animation-range: entry 0% entry 90%; }
+	.tronco { view-timeline: --tronco block; }
+	/* Un solo reloj: la curva termina justo cuando arranca el tramo del margen. */
+	.tronco::before {
+		transform-origin: top;
+		animation: crecer linear both;
+		animation-timeline: --tronco;
+		animation-range: cover 40vh cover calc(100% - 60vh);
+	}
+	.tronco::after { animation: desenrollar linear both; animation-timeline: --tronco; animation-range: cover 8vh cover 40vh; }
+	.tronco > .seccion::before, .tronco > .seccion::after {
+		animation: brotar linear backwards;
+		animation-timeline: view();
+		animation-range: cover 38% cover 48%;
+	}
+}
+@keyframes subir { from { transform: translateY(3.5rem); } }
+@keyframes crecer { from { transform: scaleY(0); } }
+@keyframes brotar { from { transform: scale(0) rotate(-140deg); } }
+@keyframes desenrollar { from { clip-path: inset(0 0 0 var(--nace, 74%)); } to { clip-path: inset(0); } }
+
+@media (max-width: 37.5rem) {
+	.etapa { grid-template-columns: minmax(0, 1fr); }
+	.etapas-barra { display: none; }
+	.tronco::before, .tronco::after, .tronco > .seccion::before, .tronco > .seccion::after { content: none; }
+}

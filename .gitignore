@@ -1,0 +1,9 @@
+.DS_Store
+.env*
+.wp-env.override.json
+.lighthouseci/
+*.log
+*.sql
+build/
+node_modules/
+vendor/

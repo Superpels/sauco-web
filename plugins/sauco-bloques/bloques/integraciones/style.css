@@ -1,0 +1,109 @@
+.wp-block-sauco-integraciones {
+	--alto: 15.625rem;
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: var(--wp--preset--spacing--grande) var(--wp--preset--spacing--enorme);
+}
+.wp-block-sauco-integraciones p { margin: 0; }
+.integraciones__diagrama {
+	flex: 3 1 min(100%, 35rem);
+	display: grid;
+	grid-template-columns: auto minmax(0, 1fr) auto;
+	align-items: center;
+	gap: 0 var(--wp--preset--spacing--pequeno);
+	min-width: 0;
+	height: var(--alto);
+	font-family: var(--wp--preset--font-family--titulos);
+	font-weight: 500;
+	letter-spacing: -0.025em;
+}
+.integraciones__origenes {
+	display: grid;
+	grid-template-rows: repeat(3, 1fr);
+	place-items: center start;
+	height: 100%;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+.integraciones__origen {
+	box-sizing: border-box;
+	display: inline-flex;
+	align-items: center;
+	min-height: 3.25rem;
+	padding-inline: var(--wp--preset--spacing--medio);
+	border: 1.5px solid color-mix(in srgb, var(--texto) 50%, transparent);
+	border-radius: 1.625rem;
+	background: none;
+	color: inherit;
+	font: inherit;
+	letter-spacing: inherit;
+	cursor: pointer;
+	transition: background-color var(--wp--custom--duracion--estado), color var(--wp--custom--duracion--estado), border-color var(--wp--custom--duracion--estado);
+	font-size: var(--wp--preset--font-size--titulo-tres);
+	line-height: 1.55;
+}
+.integraciones__origen:active { transform: translateY(1px); border-color: var(--texto); background: var(--texto); color: var(--fondo); }
+.integraciones__lineas { position: relative; height: 100%; }
+.integraciones__diagrama svg { display: block; width: 100%; height: 100%; }
+.integraciones__diagrama path {
+	fill: none;
+	stroke: var(--wp--preset--color--frambuesa);
+	stroke-width: 3;
+	stroke-linecap: round;
+}
+/* El lead que viaja hasta Salesforce: lo coloca view.js sobre la línea. */
+.integraciones__lead {
+	position: absolute;
+	top: -0.5rem;
+	left: -0.5rem;
+	width: 1rem;
+	height: 1rem;
+	border-radius: 50%;
+	background: var(--texto);
+	opacity: 0;
+	pointer-events: none;
+}
+.integraciones__destino { position: relative; }
+.integraciones__crm { font-size: var(--wp--preset--font-size--titulo-dos); line-height: 1; }
+.integraciones__leads {
+	position: absolute;
+	top: calc(100% + var(--wp--preset--spacing--muy-pequeno));
+	right: 0;
+	color: var(--suave);
+	font-family: var(--wp--preset--font-family--texto);
+	font-size: var(--wp--preset--font-size--pequeno);
+	font-weight: 400;
+	letter-spacing: normal;
+	white-space: nowrap;
+}
+.integraciones__ejemplo { flex: 1 1 min(100%, 20.625rem); min-width: 0; color: var(--suave); font-size: var(--wp--preset--font-size--pequeno); }
+.integraciones__ejemplo pre {
+	margin: 0 0 var(--wp--preset--spacing--pequeno);
+	padding: var(--wp--preset--spacing--medio) var(--wp--preset--spacing--grande);
+	border-radius: var(--wp--custom--radio--caja);
+	background: var(--caja);
+	color: var(--texto);
+	font-family: var(--wp--preset--font-family--codigo);
+	line-height: 1.6;
+	white-space: pre-wrap;
+	overflow-wrap: anywhere;
+}
+.integraciones__ejemplo code { font: inherit; }
+
+@media (hover: hover) {
+	.integraciones__origen:hover { border-color: var(--texto); background: var(--texto); color: var(--fondo); }
+}
+
+/* En móvil manda la línea: los nombres encogen para que se vea viajar el lead. */
+@media (max-width: 37.5rem) {
+	.integraciones__diagrama { grid-template-columns: auto minmax(3rem, 1fr) auto; gap: 0 var(--wp--preset--spacing--muy-pequeno); }
+	.integraciones__origen { padding-inline: var(--wp--preset--spacing--pequeno); font-size: var(--wp--preset--font-size--pequeno); white-space: nowrap; }
+	.integraciones__crm { font-size: var(--wp--preset--font-size--base); }
+	/* Más abajo, para no pisar la línea inferior. */
+	.integraciones__leads { top: calc(100% + var(--wp--preset--spacing--bloque)); }
+}
+@media (min-width: 23.4375rem) and (max-width: 37.5rem) {
+	.integraciones__crm { font-size: var(--wp--preset--font-size--titulo-tres); }
+}

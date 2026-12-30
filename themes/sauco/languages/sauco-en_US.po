@@ -1,0 +1,384 @@
+# Textos en inglés de sauco-web.com. Tras editarlo: wp i18n make-php themes/sauco/languages
+msgid ""
+msgstr ""
+"Language: en_US\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: sauco\n"
+
+#. Theme Name of the theme
+#: style.css
+#: functions.php:64
+msgid "Saúco"
+msgstr "Saúco"
+
+#: functions.php:50
+msgid "Hoja"
+msgstr "Leaf"
+
+#: functions.php:51
+msgid "Noche"
+msgstr "Night"
+
+#: functions.php:52
+msgid "Vino"
+msgstr "Wine"
+
+#: patterns/analitica.php:18
+msgid "Lo que no se mide, no se mejora"
+msgstr "What isn’t measured doesn’t improve"
+
+#: patterns/analitica.php:22
+msgid "Una web rápida no sirve de mucho si nadie sabe qué pasa en ella. Monto la medición completa para que marketing tome decisiones con datos fiables."
+msgstr "A fast website isn’t much use if nobody knows what happens on it. I set up the full measurement stack so marketing can make decisions based on reliable data."
+
+#: patterns/analitica.php:33
+msgid "GA4 y Google Tag Manager"
+msgstr "GA4 and Google Tag Manager"
+
+#: patterns/analitica.php:37
+msgid "Implementación desde cero o migración, con un contenedor ordenado y documentado."
+msgstr "Set up from scratch or migrated, with a tidy, documented container."
+
+#: patterns/analitica.php:43
+msgid "PostHog y pruebas A/B"
+msgstr "PostHog and A/B testing"
+
+#: patterns/analitica.php:47
+msgid "Analítica de producto y experimentos, para comprobar qué versión convierte mejor antes de dar un cambio por bueno."
+msgstr "Product analytics and experiments that show which version converts better before a change is made permanent."
+
+#: patterns/analitica.php:53
+msgid "Consent Mode y cookies"
+msgstr "Consent Mode and cookies"
+
+#: patterns/analitica.php:57
+msgid "Banner y Consent Mode v2 conformes al RGPD, sin perder datos de modelado."
+msgstr "A GDPR-compliant banner and Consent Mode v2, without losing modeled data."
+
+#: patterns/analitica.php:63
+msgid "Eventos, conversiones y embudos"
+msgstr "Events, conversions and funnels"
+
+#: patterns/analitica.php:67
+msgid "Cada formulario, reserva o descarga medido, con embudos que muestran dónde se pierde el usuario."
+msgstr "Every form, booking and download tracked, with funnels that show where users drop off."
+
+#: patterns/analitica.php:73
+msgid "Auditoría de datos y etiquetado"
+msgstr "Data and tagging audits"
+
+#: patterns/analitica.php:77
+msgid "Reviso qué se mide, qué sobra y qué está mal, y lo dejo limpio."
+msgstr "I review what’s tracked, what’s redundant and what’s wrong, and clean it up."
+
+#: patterns/analitica.php:83
+msgid "Atribución y rendimiento"
+msgstr "Attribution and performance"
+
+#: patterns/analitica.php:87
+msgid "Qué canales y campañas traen negocio de verdad, no solo visitas."
+msgstr "Which channels and campaigns bring in real business, not just visits."
+
+#: patterns/analitica.php:93
+msgid "Dashboards de seguimiento"
+msgstr "Reporting dashboards"
+
+#: patterns/analitica.php:97
+msgid "Paneles claros para que cada equipo vea sus métricas sin pedir informes."
+msgstr "Clear dashboards so each team can see its metrics without asking for reports."
+
+#: patterns/analitica.php:104
+msgid "Lo que esta página está midiendo ahora mismo"
+msgstr "What this page is measuring right now"
+
+#: patterns/analitica.php:108
+msgid "Sigue navegando y verás entrar cada evento. Es una demostración: los datos no salen de tu navegador."
+msgstr "Keep browsing and you’ll see each event come in. It’s a demo: the data never leaves your browser."
+
+#: patterns/cabecera.php:20
+msgid "Principal"
+msgstr "Main"
+
+#: patterns/cabecera.php:21
+#: patterns/stack.php:99
+msgid "Integraciones"
+msgstr "Integrations"
+
+#: patterns/cabecera.php:22
+msgid "Trayectoria"
+msgstr "Experience"
+
+#: patterns/cabecera.php:23
+msgid "Stack"
+msgstr "Stack"
+
+#: patterns/cabecera.php:24
+msgid "Analítica"
+msgstr "Analytics"
+
+#: patterns/cabecera.php:25
+msgid "Contacto"
+msgstr "Contact"
+
+#: patterns/cabecera.php:36
+msgid "Menú"
+msgstr "Menu"
+
+#: patterns/como-trabajo.php:17
+msgid "Cinco principios que no negocio"
+msgstr "Five principles I don’t compromise on"
+
+#: patterns/como-trabajo.php:23
+msgid "Rápida por defecto."
+msgstr "Fast by default."
+
+#: patterns/como-trabajo.php:27
+msgid "Sin jQuery ni librerías que no hagan falta. Cada kilobyte de JavaScript tiene que justificarse."
+msgstr "No jQuery and no unnecessary libraries. Every kilobyte of JavaScript has to earn its place."
+
+#: patterns/como-trabajo.php:33
+msgid "Para todo el mundo."
+msgstr "For everyone."
+
+#: patterns/como-trabajo.php:38
+msgid "HTML semántico, navegación con teclado y contraste suficiente. La accesibilidad se construye desde el principio, no se añade al final."
+msgstr "Semantic HTML, keyboard navigation and sufficient contrast. Accessibility is built in from the start, not added at the end."
+
+#: patterns/como-trabajo.php:47
+msgid "Medir antes de cambiar."
+msgstr "Measure before changing."
+
+#: patterns/como-trabajo.php:51
+msgid "Hipótesis, prueba y dato. Un rediseño sin medición es una opinión."
+msgstr "Hypothesis, test, data. A redesign without measurement is just an opinion."
+
+#: patterns/como-trabajo.php:57
+msgid "Código que otro pueda mantener."
+msgstr "Code someone else can maintain."
+
+#: patterns/como-trabajo.php:61
+msgid "Estándares de WordPress, control de versiones y documentación. El equipo de marketing edita sin miedo a romper nada."
+msgstr "WordPress coding standards, version control and documentation. The marketing team can edit without fear of breaking anything."
+
+#: patterns/como-trabajo.php:67
+msgid "Fiel al diseño, al píxel."
+msgstr "True to the design, to the pixel."
+
+#: patterns/como-trabajo.php:71
+msgid "Me da igual el formato: Figma, Photoshop, PDF o incluso InDesign. Lo verás en el navegador tal cual: espaciados, tipografías, estados y animaciones. Y adaptado a cada pantalla sin perder ese detalle."
+msgstr "Any format works for me: Figma, Photoshop, PDF or even InDesign. You’ll see it in the browser exactly as designed: spacing, type, states and animations. And adapted to every screen without losing that detail."
+
+#: patterns/como-trabajo.php:77
+msgid "Esta web sigue los mismos principios."
+msgstr "This site follows the same principles."
+
+#: patterns/como-trabajo.php:77
+msgid "Su código está en GitHub."
+msgstr "Its code is on GitHub."
+
+#: patterns/contacto.php:20
+msgid "¿Buscas un desarrollador senior que se haga cargo de tus proyectos de WordPress?"
+msgstr "Looking for a senior developer to take charge of your WordPress projects?"
+
+#: patterns/contacto.php:24
+msgid "Estoy abierto a nuevas oportunidades laborales como desarrollador WordPress senior. Escríbeme y te respondo en menos de 48 horas."
+msgstr "I’m open to new opportunities as a senior WordPress developer. Write to me and I’ll reply within 48 hours."
+
+#: patterns/contacto.php:41
+msgid "Descargar CV (PDF)"
+msgstr "Download CV (PDF)"
+
+#: patterns/inicio.php:22
+msgid "Código WordPress hecho a mano, medido y pensado para vender."
+msgstr "Handcrafted WordPress code, measured and built to sell."
+
+#: patterns/inicio.php:26
+msgid "Más de 16 años creando temas, plugins e integraciones a medida. Los últimos 3, como único desarrollador de una web corporativa internacional."
+msgstr "Over 16 years building custom themes, plugins and integrations. The last 3 as the sole developer of an international corporate website."
+
+#: patterns/inicio.php:31
+msgid "Hablemos"
+msgstr "Let’s talk"
+
+#: patterns/inicio.php:35
+msgid "Descargar CV"
+msgstr "Download CV"
+
+#: patterns/inicio.php:40
+msgid "Abierto a nuevas oportunidades laborales."
+msgstr "Open to new job opportunities."
+
+#: patterns/integraciones.php:17
+msgid "Integraciones para que cada lead llegue a marketing sin pasos manuales"
+msgstr "Integrations that get every lead to marketing with no manual steps"
+
+#: patterns/integraciones.php:21
+msgid "Pruébalo: pulsa un origen y sigue el lead."
+msgstr "Try it: press a source and follow the lead."
+
+#: patterns/no-encontrada.php:15
+msgid "Esta página no existe"
+msgstr "This page doesn’t exist"
+
+#: patterns/no-encontrada.php:19
+msgid "Volver al inicio"
+msgstr "Back to home"
+
+#: patterns/pie.php:19
+msgid "© 2027 Antxon Saúco · Hecho a mano y con cariño con WordPress"
+msgstr "© 2027 Antxon Saúco · Handmade with care, using WordPress"
+
+#: patterns/pie.php:24
+msgid "Aviso legal"
+msgstr "Legal notice (in Spanish)"
+
+#: patterns/pie.php:28
+msgid "Privacidad"
+msgstr "Privacy (in Spanish)"
+
+#: patterns/sobre-mi.php:18
+msgid "Desarrollador WordPress, con mentalidad de producto."
+msgstr "A WordPress developer with a product mindset."
+
+#: patterns/sobre-mi.php:22
+msgid "Antxon Saúco, sonriente y con los brazos cruzados"
+msgstr "Antxon Saúco, smiling with arms crossed"
+
+#: patterns/sobre-mi.php:29
+msgid "Soy Antxon, desarrollador WordPress senior en El Campello (Alicante). Llevo más de 16 años construyendo webs a medida: primero por mi cuenta, después en agencia y ahora in-house en Facephi."
+msgstr "I’m Antxon, a senior WordPress developer in El Campello (Alicante, Spain). I’ve been building custom websites for over 16 years: first freelance, then at an agency and now in-house at Facephi."
+
+#: patterns/sobre-mi.php:33
+msgid "No uso temas comprados ni constructores visuales. Escribo el tema, los bloques y los plugins que cada proyecto necesita, y conecto WordPress con el resto de herramientas de la empresa mediante APIs y webhooks."
+msgstr "I don’t use off-the-shelf themes or page builders. I write the theme, blocks and plugins each project needs, and connect WordPress to the rest of the company’s tools through APIs and webhooks."
+
+#: patterns/sobre-mi.php:37
+msgid "Me obsesionan tres cosas: que la web cargue rápido, que la pueda usar todo el mundo y que cada cambio se mida. Por eso además de desarrollador soy CRO engineer."
+msgstr "I’m obsessed with three things: that the site loads fast, that everyone can use it, and that every change is measured. That’s why I’m a CRO engineer as well as a developer."
+
+#: patterns/sobre-mi.php:48
+msgid "años de experiencia"
+msgstr "years of experience"
+
+#: patterns/sobre-mi.php:58
+msgid "webs entregadas"
+msgstr "websites delivered"
+
+#: patterns/sobre-mi.php:68
+msgid "años como único desarrollador de una web corporativa internacional"
+msgstr "years as the sole developer of an international corporate website"
+
+#: patterns/stack.php:17
+msgid "Con qué trabajo"
+msgstr "What I work with"
+
+#: patterns/stack.php:28
+msgid "Temas de bloques"
+msgstr "Block themes"
+
+#: patterns/stack.php:32
+msgid "Gutenberg y bloques a medida"
+msgstr "Gutenberg and custom blocks"
+
+#: patterns/stack.php:36
+msgid "Plugins a medida"
+msgstr "Custom plugins"
+
+#: patterns/stack.php:44
+msgid "WordPress headless"
+msgstr "Headless WordPress"
+
+#: patterns/stack.php:56
+msgid "Pasarelas de pago a medida"
+msgstr "Custom payment gateways"
+
+#: patterns/stack.php:63
+msgid "Código"
+msgstr "Code"
+
+#: patterns/stack.php:72
+msgid "JavaScript sin dependencias"
+msgstr "Dependency-free JavaScript"
+
+#: patterns/stack.php:76
+msgid "HTML semántico"
+msgstr "Semantic HTML"
+
+#: patterns/stack.php:80
+msgid "CSS moderno"
+msgstr "Modern CSS"
+
+#: patterns/stack.php:104
+msgid "APIs y webhooks"
+msgstr "APIs and webhooks"
+
+#: patterns/stack.php:135
+msgid "Calidad y negocio"
+msgstr "Quality and business"
+
+#: patterns/stack.php:140
+msgid "CRO y pruebas A/B"
+msgstr "CRO and A/B testing"
+
+#: patterns/stack.php:144
+msgid "Rendimiento y Core Web Vitals"
+msgstr "Performance and Core Web Vitals"
+
+#: patterns/stack.php:148
+msgid "Accesibilidad WCAG"
+msgstr "WCAG accessibility"
+
+#: patterns/stack.php:152
+msgid "SEO técnico"
+msgstr "Technical SEO"
+
+#: patterns/trayectoria.php:17
+msgid "Más de 60 webs y una forma de trabajar"
+msgstr "Over 60 websites and one way of working"
+
+#: patterns/trayectoria.php:22
+msgid "Sauco Web, 7 años"
+msgstr "Sauco Web, 7 years"
+
+#: patterns/trayectoria.php:26
+msgid "Modern Talking, 8 años"
+msgstr "Modern Talking, 8 years"
+
+#: patterns/trayectoria.php:30
+msgid "Facephi, 3 años"
+msgstr "Facephi, 3 years"
+
+#: patterns/trayectoria.php:42
+msgid "2024–actualidad"
+msgstr "2024–present"
+
+#: patterns/trayectoria.php:52
+msgid "Desarrollo web in-house y optimización de la conversión con pruebas medidas."
+msgstr "In-house web development and conversion optimization through measured testing."
+
+#: patterns/trayectoria.php:64
+msgid "8 años"
+msgstr "8 years"
+
+#: patterns/trayectoria.php:70
+msgid "De desarrollador WordPress a responsable del departamento, con dos personas a mi cargo"
+msgstr "From WordPress developer to head of department, managing two people"
+
+#: patterns/trayectoria.php:74
+msgid "Más de 60 webs para empresas, clínicas, hoteles, restaurantes e industria, 14 de ellas como responsable de proyecto. Muchas tiendas WooCommerce, algunas con pasarelas de pago a medida inspiradas en el checkout de Shopify."
+msgstr "Over 60 websites for companies, clinics, hotels, restaurants and industry, 14 of them as project lead. Many WooCommerce stores, some with custom payment gateways inspired by Shopify’s checkout."
+
+#: patterns/trayectoria.php:86
+msgid "7 años"
+msgstr "7 years"
+
+#: patterns/trayectoria.php:92
+msgid "Desarrollador freelance"
+msgstr "Freelance developer"
+
+#: patterns/trayectoria.php:96
+msgid "Webs y tiendas online a medida para pymes y agencias, en marca blanca cuando hacía falta."
+msgstr "Custom websites and online stores for small businesses and agencies, white-label when needed."

@@ -1,0 +1,16 @@
+.wp-block-sauco-embudo { margin: 0; }
+.wp-block-sauco-embudo svg { display: block; width: 100%; height: auto; overflow: visible; }
+.wp-block-sauco-embudo figcaption {
+	display: flex;
+	justify-content: space-between;
+	margin-top: var(--wp--preset--spacing--medio);
+	font-weight: 500;
+}
+.embudo__visitas { fill: none; stroke: var(--texto); stroke-linecap: round; }
+.embudo__flor { transform: scale(var(--flor)); }
+.embudo__baya { transform: scale(var(--fruto)); }
+.embudo__petalos { fill: var(--petalo); }
+.embudo__centro { fill: var(--acento); }
+.embudo__piel { fill: var(--wp--preset--color--baya-clara); }
+.embudo__reflejo { fill: none; stroke: var(--wp--preset--color--marfil); stroke-width: 0.13; stroke-linecap: round; }
+.embudo__gota { fill: var(--acento); opacity: 0; }

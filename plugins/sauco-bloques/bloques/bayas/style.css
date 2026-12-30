@@ -1,0 +1,10 @@
+.wp-block-sauco-bayas { position: absolute; right: 0; bottom: 0; width: 40%; pointer-events: none; }
+.wp-block-sauco-bayas svg { display: block; width: 100%; height: auto; overflow: visible; }
+.bayas__baya { fill: var(--wp--preset--color--baya); }
+.bayas__honda { fill: var(--wp--preset--color--baya-honda); }
+.bayas__viva { fill: var(--wp--preset--color--baya-viva); }
+.bayas__reflejo { fill: none; stroke: var(--brillo); stroke-width: 0.15; stroke-linecap: round; }
+
+@media (max-width: 43.75rem) {
+	.wp-block-sauco-bayas { width: 100%; }
+}
