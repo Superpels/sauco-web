@@ -287,10 +287,6 @@ msgstr "Gutenberg and custom blocks"
 msgid "Plugins a medida"
 msgstr "Custom plugins"
 
-#: patterns/stack.php:44
-msgid "WordPress headless"
-msgstr "Headless WordPress"
-
 #: patterns/stack.php:56
 msgid "Pasarelas de pago a medida"
 msgstr "Custom payment gateways"

@@ -82,6 +82,9 @@ add_action(
 		}
 
 		nocache_headers();
+		// LiteSpeed no hace caso de las cabeceras: si guardara el PDF, las descargas no se contarían.
+		do_action( 'litespeed_control_set_nocache', 'sauco-cv' ); // phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound -- Es de LiteSpeed Cache.
+		header( 'X-LiteSpeed-Cache-Control: no-cache' );
 		$ruta = sauco_cv_a_entregar();
 		if ( '' === $ruta ) {
 			global $wp_query;

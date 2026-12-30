@@ -41,10 +41,6 @@ defined( 'ABSPATH' ) || exit;
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li><?php esc_html_e( 'WordPress headless', 'sauco' ); ?></li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
 <li>Multisite</li>
 <!-- /wp:list-item -->
 

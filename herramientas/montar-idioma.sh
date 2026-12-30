@@ -9,7 +9,8 @@ set -eu
 URL="${1:?Falta la dirección del sitio en español}"
 IDIOMA="${2:?Falta el idioma: es o en}"
 AQUI="$(cd "$(dirname "$0")" && pwd)"
-wp() { "${WP:-wp}" "$@"; }
+# «command» evita que la función se llame a sí misma.
+wp() { command "${WP:-wp}" "$@"; }
 
 case "$IDIOMA" in
 	es)

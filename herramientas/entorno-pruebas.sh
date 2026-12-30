@@ -11,7 +11,8 @@ URL="${2:?Falta la dirección}"
 RAIZ="$(cd "$(dirname "$0")/.." && pwd)"
 mkdir -p "$CARPETA"
 cd "$CARPETA"
-wp() { "${WP:-wp}" "$@"; }
+# «command» evita que la función se llame a sí misma.
+wp() { command "${WP:-wp}" "$@"; }
 
 wp core download --skip-content
 wp config create --dbname="${DB_NAME:-wordpress}" --dbuser="${DB_USER:-root}" --dbpass="${DB_PASSWORD:-}" --dbhost="${DB_HOST:-127.0.0.1}"
